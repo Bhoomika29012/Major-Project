@@ -25,3 +25,4 @@ tldextract
 lightgbm
 whois
 pymongo
+easyocr==1.7.2
